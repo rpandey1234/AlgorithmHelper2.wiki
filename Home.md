@@ -1,5 +1,7 @@
 Welcome to the AlgorithmHelper2 wiki! Test Heroku deploy. 
 
+# And a header
+
 <details><summary>stuff with *mark* **down**</summary><p>
 
 ## _formatted_ **heading** with [a](link)
