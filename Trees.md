@@ -15,4 +15,5 @@ In pre-order traversal, the current node is processed *before* either of the sub
 
 The running time of a tree traversal algorithm is proportional to the height of the tree, which is ideally `O(log n)` if the tree is *balanced*. A binary tree is deemed balanced if, at each node, the height of the left and right subtrees differ by at most one. Two types of self-balancing trees are AVL trees and red-black trees.
 
-### [BST on WIkipedia ](https://en.wikipedia.org/wiki/Binary_search_tree)
+### References
+- [BST on WIkipedia ](https://en.wikipedia.org/wiki/Binary_search_tree)
