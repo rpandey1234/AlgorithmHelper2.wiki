@@ -1,0 +1,1 @@
+This wiki page is for Graph related things, perhaps activities vs. fragments, garbage collection, and lifecycles. 

@@ -1,1 +1,0 @@
-This wiki page is for Android related things, perhaps activities vs. fragments, garbage collection, and lifecycles. 
